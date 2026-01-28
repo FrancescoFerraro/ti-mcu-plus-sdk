@@ -1,0 +1,21 @@
+var searchData=
+[
+  ['panel_5fclose_21073',['Panel_close',['../group__BOARD__PANEL__MODULE.html#ga0d6b644f8543fd86fb2a265463fe28d4',1,'panel.h']]],
+  ['panel_5fcontrol_21074',['Panel_control',['../group__BOARD__PANEL__MODULE.html#ga690097b947a3a3fd7137a34862d9cd28',1,'panel.h']]],
+  ['panel_5fdeinit_21075',['Panel_deinit',['../group__BOARD__PANEL__MODULE.html#ga056c65a174749bf39eede3b14a8f9773',1,'panel.h']]],
+  ['panel_5fgethandle_21076',['Panel_getHandle',['../group__BOARD__PANEL__MODULE.html#gabd3e181e67445adf0cff8ab296197233',1,'panel.h']]],
+  ['panel_5fgetpanelinterfaceindex_21077',['Panel_getPanelInterfaceIndex',['../group__BOARD__PANEL__MODULE.html#ga0945cb2567e3ddbb3768202a6f488d92',1,'panel.h']]],
+  ['panel_5finit_21078',['Panel_init',['../group__BOARD__PANEL__MODULE.html#ga3d828466d821892802b29ed7d853d111',1,'panel.h']]],
+  ['panel_5fopen_21079',['Panel_open',['../group__BOARD__PANEL__MODULE.html#ga51587a78dee906fcdc2aaa50f8a7fd2c',1,'panel.h']]],
+  ['panel_5freset_21080',['Panel_reset',['../group__BOARD__PANEL__MODULE.html#gabeff0c05d5fdd5d30a4dc400d8199306',1,'panel.h']]],
+  ['pinmux_5fconfig_21081',['Pinmux_config',['../group__DRV__PINMUX__MODULE.html#ga416b7b8c652a8c2abc8a5ce6510f7b4d',1,'pinmux.h']]],
+  ['pinmux_5flockmmr_21082',['Pinmux_lockMMR',['../group__DRV__PINMUX__MODULE.html#ga02c84082be51b44f3234ffd7be966c9d',1,'pinmux.h']]],
+  ['pinmux_5funlockmmr_21083',['Pinmux_unlockMMR',['../group__DRV__PINMUX__MODULE.html#ga7490aea42db00fed2a5d4129b66cbf28',1,'pinmux.h']]],
+  ['pmic_5fclose_21084',['PMIC_close',['../group__BOARD__PMIC__MODULE.html#ga8bf0f7313eb0eee09344d972fdede780',1,'pmic.h']]],
+  ['pmic_5fcritsecstartfn_21085',['PMIC_critSecStartFn',['../group__BOARD__PMIC__MODULE.html#ga9a38bbc83cb8fc865dcd98f2162bf80c',1,'pmic.h']]],
+  ['pmic_5fcritsecstopfn_21086',['PMIC_critSecStopFn',['../group__BOARD__PMIC__MODULE.html#gada86fb76cc3021cda02575339ec4fc24',1,'pmic.h']]],
+  ['pmic_5fdeinit_21087',['PMIC_deinit',['../group__BOARD__PMIC__MODULE.html#gaa1fbfd7cce32768e80dc17bd0daf730e',1,'pmic.h']]],
+  ['pmic_5fgethandle_21088',['PMIC_getHandle',['../group__BOARD__PMIC__MODULE.html#gac8fe15f5cb145ba614725da7f71cd698',1,'pmic.h']]],
+  ['pmic_5finit_21089',['PMIC_init',['../group__BOARD__PMIC__MODULE.html#ga7e313ab420665ac40808109496b96f03',1,'pmic.h']]],
+  ['pmic_5fopen_21090',['PMIC_open',['../group__BOARD__PMIC__MODULE.html#ga70122676719166e2d73b7fde2d6217ea',1,'pmic.h']]]
+];
